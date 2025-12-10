@@ -1,5 +1,6 @@
 package com.douzone.mcp.runner;
 
+import com.douzone.mcp.practice.solution.dp.Solution_2;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.stereotype.Component;
 
@@ -11,7 +12,7 @@ public class ProblemRunner implements CommandLineRunner{
 
 	@Override
 	public void run(String... args) throws Exception {
-	   Problem problem = new Solution_1();
+	   Problem problem = new Solution_2();
        problem.solve();
 		
 	}
