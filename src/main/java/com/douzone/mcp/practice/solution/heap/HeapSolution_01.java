@@ -36,7 +36,6 @@ public class HeapSolution_01 implements Problem{
         	String cmd = arrs[0];
         	int num = Integer.parseInt(arrs[1]);
         	
-        	
         	if(cmd.equals("I")) {
         		Node node = new Node(num,id);
         		 minHeap.add(node);
@@ -44,14 +43,7 @@ public class HeapSolution_01 implements Problem{
                  visited[id] = true;
                  id++;
         	}
-        	
         }
-        
-        
 		return answer;
 	}
-	
-	
-	
-
 }
